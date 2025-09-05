@@ -110,17 +110,17 @@ class Home extends Component {
                         className="card-img-top img algo-image"
                         src={element.imgUrl}
                         alt={element.name}
-                        style={{ 
-                          width: "100%", 
-                          height: "200px", 
+                        style={{
+                          width: "100%",
+                          height: "200px",
                           objectFit: "contain",
-                          transition: "transform 0.3s ease"
+                          transition: "transform 0.3s ease",
                         }}
                       />
                     </TransformComponent>
                   </TransformWrapper>
                   <div className="image-overlay">
-                    <button 
+                    <button
                       className="explore-btn"
                       onClick={() => (window.location.href = element.link)}
                     >
@@ -133,7 +133,9 @@ class Home extends Component {
                   className="card-body"
                 >
                   <h3 className="card-text algo-name">{element.name}</h3>
-                  <p className="interaction-hint">Click & drag to pan • Scroll to zoom • Double-click to reset</p>
+                  <p className="interaction-hint">
+                    Click & drag to pan • Scroll to zoom • Double-click to reset
+                  </p>
                 </div>
               </div>
             </li>
