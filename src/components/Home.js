@@ -6,6 +6,7 @@ import { ReactComponent as LogoIcon } from "../assets/analytics.svg";
 import bar from "../assets/bar-chart.svg";
 import graph from "../assets/graph.svg";
 import convex from "../assets/convex.svg";
+import { TransformWrapper, TransformComponent } from "react-zoom-pan-pinch";
 class Home extends Component {
   constructor() {
     super();
@@ -92,19 +93,47 @@ class Home extends Component {
               key={index}
               className="list-inline-item ml-5 mr-5 mb-2"
               style={{ cursor: "pointer" }}
-              onClick={() => (window.location.href = element.link)}
             >
-              <div className="card" style={{ width: "14rem" }}>
-                <img
-                  className="card-img-top img algo-image"
-                  src={element.imgUrl}
-                  alt={element.name}
-                />
+              <div className="card interactive-card" style={{ width: "14rem" }}>
+                <div className="image-container">
+                  <TransformWrapper
+                    initialScale={1}
+                    minScale={0.5}
+                    maxScale={3}
+                    centerOnInit={true}
+                    wheel={{ step: 0.1 }}
+                    pinch={{ step: 5 }}
+                    doubleClick={{ disabled: false, step: 0.7 }}
+                  >
+                    <TransformComponent>
+                      <img
+                        className="card-img-top img algo-image"
+                        src={element.imgUrl}
+                        alt={element.name}
+                        style={{ 
+                          width: "100%", 
+                          height: "200px", 
+                          objectFit: "contain",
+                          transition: "transform 0.3s ease"
+                        }}
+                      />
+                    </TransformComponent>
+                  </TransformWrapper>
+                  <div className="image-overlay">
+                    <button 
+                      className="explore-btn"
+                      onClick={() => (window.location.href = element.link)}
+                    >
+                      Explore {element.name}
+                    </button>
+                  </div>
+                </div>
                 <div
                   style={{ backgroundColor: "transparent" }}
                   className="card-body"
                 >
                   <h3 className="card-text algo-name">{element.name}</h3>
+                  <p className="interaction-hint">Click & drag to pan • Scroll to zoom • Double-click to reset</p>
                 </div>
               </div>
             </li>
