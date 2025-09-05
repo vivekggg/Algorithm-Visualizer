@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/Algorithm-Visualizer/static/css/main.ddc18bfc.css",
-    "main.js": "/Algorithm-Visualizer/static/js/main.9a38ad11.js",
+    "main.css": "/Algorithm-Visualizer/static/css/main.17da86d1.css",
+    "main.js": "/Algorithm-Visualizer/static/js/main.1b3de437.js",
     "static/media/pathfinder.gif": "/Algorithm-Visualizer/static/media/pathfinder.86ada55a926f13ba759d.gif",
     "static/media/convex_instruct.gif": "/Algorithm-Visualizer/static/media/convex_instruct.ce6d786d4e43f45feda3.gif",
     "static/media/convex.svg": "/Algorithm-Visualizer/static/media/convex.c230bd082b61717685c2a3b7f3830390.svg",
@@ -14,11 +14,11 @@
     "static/media/linkedin.svg": "/Algorithm-Visualizer/static/media/linkedin.6ecd875962602bcea461bf34e5acecdf.svg",
     "index.html": "/Algorithm-Visualizer/index.html",
     "static/media/bar-chart.svg": "/Algorithm-Visualizer/static/media/bar-chart.0f3cbd4a9f7afb867d671bdb54a9f096.svg",
-    "main.ddc18bfc.css.map": "/Algorithm-Visualizer/static/css/main.ddc18bfc.css.map",
-    "main.9a38ad11.js.map": "/Algorithm-Visualizer/static/js/main.9a38ad11.js.map"
+    "main.17da86d1.css.map": "/Algorithm-Visualizer/static/css/main.17da86d1.css.map",
+    "main.1b3de437.js.map": "/Algorithm-Visualizer/static/js/main.1b3de437.js.map"
   },
   "entrypoints": [
-    "static/css/main.ddc18bfc.css",
-    "static/js/main.9a38ad11.js"
+    "static/css/main.17da86d1.css",
+    "static/js/main.1b3de437.js"
   ]
 }
