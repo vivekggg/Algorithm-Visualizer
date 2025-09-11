@@ -1,5 +1,5 @@
 import React from "react";
-import { Route, Routes, BrowserRouter as Router } from "react-router-dom";
+import { Route, Switch, HashRouter } from "react-router-dom";
 import "./App.css";
 import Sorting from "./components/Sorting/Sorting";
 import Home from "./components/Home";
@@ -8,16 +8,16 @@ import ConvexHull from "./components/ConvexHull/ConvexHull";
 function App() {
   return (
     <div className="App">
-      <Router>
+      <HashRouter>
         <div>
-          <Routes>
-            <Route path="/pathfind" element={<Pathfinding />} />
-            <Route path="/sorting" element={<Sorting />} />
-            <Route path="/convexhull" element={<ConvexHull />} />
-            <Route path="/" element={<Home />} />
-          </Routes>
+          <Switch>
+            <Route path="/pathfind" component={Pathfinding} />
+            <Route path="/sorting" component={Sorting} />
+            <Route path="/convexhull" component={ConvexHull} />
+            <Route path="/" component={Home} />
+          </Switch>
         </div>
-      </Router>
+      </HashRouter>
     </div>
   );
 }

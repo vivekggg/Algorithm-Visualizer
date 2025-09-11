@@ -7,6 +7,7 @@ import bar from "../assets/bar-chart.svg";
 import graph from "../assets/graph.svg";
 import convex from "../assets/convex.svg";
 import { TransformWrapper, TransformComponent } from "react-zoom-pan-pinch";
+import { Link } from "react-router-dom";
 class Home extends Component {
   constructor() {
     super();
@@ -120,12 +121,11 @@ class Home extends Component {
                     </TransformComponent>
                   </TransformWrapper>
                   <div className="image-overlay">
-                    <button
-                      className="explore-btn"
-                      onClick={() => (window.location.href = element.link)}
-                    >
-                      Explore {element.name}
-                    </button>
+                    <Link to={element.link}>
+                      <button className="explore-btn">
+                        Explore {element.name}
+                      </button>
+                    </Link>
                   </div>
                 </div>
                 <div

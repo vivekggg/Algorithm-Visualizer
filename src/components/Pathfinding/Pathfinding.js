@@ -1,18 +1,10 @@
 import React, { Component } from "react";
 import "../../styles/Pathfinding.css";
 import Node from "./Node";
-// import PriorityQueue from "js-priority-queue"; // Unused import
 import Dijkstra from "./algorithms/Dijkstra";
 import Instruct from "../Instructions/Instruct";
 import instruct_gif from "../../assets/pathfinder.gif";
 import { NavLink } from "react-router-dom";
-// function node(row,col,dis){ // Unused function
-//     return({
-//         row,
-//         col,
-//         dis
-//     })
-// }
 
 class Pathfinding extends Component {
   constructor() {

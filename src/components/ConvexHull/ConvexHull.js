@@ -128,11 +128,11 @@ class ConvexHull extends Component {
     return 1;
   };
   orientation = (a, b, c) => {
-    var alpha = (b.y - a.y) / (b.x - a.x);
-    var beta = (c.y - b.y) / (c.x - b.x);
-    if (alpha > beta) return 1;
-    else if (beta > alpha) return -1;
-    return 0;
+    // Using cross product to determine orientation to avoid division by zero
+    const val = (b.y - a.y) * (c.x - b.x) - (b.x - a.x) * (c.y - b.y);
+    if (val > 0) return 1;      // Clockwise
+    else if (val < 0) return -1; // Counter-clockwise
+    return 0;                   // Collinear
   };
   convexHull = (e) => {
     e.preventDefault();

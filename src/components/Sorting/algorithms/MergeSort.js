@@ -1,5 +1,4 @@
 const mergeSort=(arr,length)=>{
-    // console.log(arr);
     var result=[]
     sort(arr,0,length-1,result);
     arr.forEach(element => {
@@ -7,7 +6,6 @@ const mergeSort=(arr,length)=>{
     });
     result.push(JSON.parse(JSON.stringify(arr)));
     return result;
-    // console.log(result);
 }
 function sort(arr,l,r,result){
     if(l<r){
@@ -23,7 +21,6 @@ function merge(arr,l,m,r,result){
     let temp_right=[];
     
     for(let i=l;i<=m;i++){
-        // console.log(JSON.parse(JSON.stringify(arr[i])));
         temp_left.push(JSON.parse(JSON.stringify(arr[i])));
     }
     for(let i=m+1;i<=r;i++){
@@ -37,14 +34,12 @@ function merge(arr,l,m,r,result){
         if(temp_left[i].value<=temp_right[j].value){
             arr[k]=temp_left[i];
             arr[k].style="bar-swap";
-            // result.push(JSON.parse(JSON.stringify(arr)));
             i++;
             k++;
         }
         else{
             arr[k]=temp_right[j];
             arr[k].style="bar-swap";
-            // result.push(JSON.parse(JSON.stringify(arr)));
             j++;
             k++;
         }
@@ -52,14 +47,12 @@ function merge(arr,l,m,r,result){
     while(i<n1){
         arr[k]=temp_left[i];
         arr[k].style="bar-swap";
-        // result.push(JSON.parse(JSON.stringify(arr)));
         k++;
         i++;
     }
     while(j<n2){
         arr[k]=temp_right[j];
         arr[k].style="bar-swap";
-        // result.push(JSON.parse(JSON.stringify(arr)));
         k++;
         j++;
     }

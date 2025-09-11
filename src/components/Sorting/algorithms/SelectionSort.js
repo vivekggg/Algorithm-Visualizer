@@ -1,23 +1,20 @@
 const selectionSort = (arr, length) => {
   var results = [];
   for (let i = 0; i < length; i++) {
-    let max = i;
+    let min = i;
     arr[i].style = "bar-swap";
     for (let j = i + 1; j < length; j++) {
-      if (arr[j].value < arr[max].value) {
-        arr[max].style = "bar";
-        max = j;
+      if (arr[j].value < arr[min].value) {
+        arr[min].style = "bar";
+        min = j;
       }
       arr[j].style = "bar-swap";
-      arr[max].style = "bar-min";
+      arr[min].style = "bar-min";
       results.push(JSON.parse(JSON.stringify(arr)));
       arr[j].style = "bar";
-      // arr[max].style="bar-min"
-      if (j === arr.length) {
-      }
     }
     arr[i].style = "bar";
-    [arr[i], arr[max]] = [arr[max], arr[i]];
+    [arr[i], arr[min]] = [arr[min], arr[i]];
     arr[i].style = "bar-sorted";
     results.push(JSON.parse(JSON.stringify(arr)));
   }

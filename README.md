@@ -1,45 +1,65 @@
-<a href="https://algorithm-visualizer.vercel.app/">
-    <img src="./src/assets/heading_logo.png" alt="Algo Visualizer" title="Algorithm Visualizer" align="left" height="70" />
-</a>
-<br/><br/>
 
-##   
+live demo -"https://vivekggg.github.io/Algorithm-Visualizer/#/"
 
-Fascinated with DS and Algorithm?!!</br>
-This website can be used to visualize multiple algorithms which includes Sorting, Pathfinding and ConvexHull. You can access it here:
-https://algorithm-visualizer.vercel.app/
+# Algorithm Visualizer
 
-![Branch master](https://img.shields.io/badge/branch-master-brightgreen.svg?style=flat-square) [![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/arnabuchiha/Algorithm-Visualizer/blob/master/LICENSE)
+An interactive web application for visualizing various algorithms in computer science. This tool helps students and developers understand how different algorithms work through animated visualizations.
 
+## Features
 
-## Algorithms
+### Sorting Algorithms
 
-- ### Sorting
+- **Selection Sort**: A simple comparison-based sorting algorithm
+- **Merge Sort**: An efficient, divide-and-conquer sorting algorithm
+- **Quick Sort**: A highly efficient sorting algorithm using divide-and-conquer strategy
 
-  - Selection Sort
-  - Merge Sort
-  - Quick Sort
-  <br/><br/>
-  <img src="./screenshots/sorting.gif"/>
+<img src="./screenshots/sorting.gif" alt="Sorting Visualization" width="600"/>
 
-- ### Pathfinding
-  - Dijkstra's algorithm
-  <br/><br/>
-  <img src="./screenshots/pathfinder.gif"/>  
+### Pathfinding Algorithms
 
-- ### ConvexHull 
-  - Graham's Scan
-  <br/><br/>
-  <img src="./screenshots/convex_instruct.gif"/>  
+- **Dijkstra's Algorithm**: Finds the shortest path between nodes in a graph
 
+<img src="./screenshots/pathfinder.gif" alt="Pathfinding Visualization" width="600"/>
+
+### Computational Geometry
+
+- **Graham's Scan**: Algorithm for computing the convex hull of a finite set of points
+
+<img src="./screenshots/convex_instruct.gif" alt="Convex Hull Visualization" width="600"/>
+
+## Technologies Used
+
+- React.js
+- JavaScript
+- HTML/CSS
+- Material UI
+- Framer Motion
 
 ## Installation
 
-- Install Node on your computer
-- Open CMD on your computer and change the directory to the place where you cloned the front-end repository.
-- Run the command **npm install** to install all the necessary packages from node server.
-- Now run the command **npm start** to run the app on your localhost.
-- Run the app live on **localhost:3000** 
 
-<p align="center">
-Show some love ❤️ and Star ⭐️ the Repository to support the project.
+2. Install dependencies
+   ```bash
+   npm install
+   ```
+
+3. Start the development server
+   ```bash
+   npm start
+   ```
+
+4. Open your browser and navigate to:
+   ```
+   http://localhost:3000
+   ```
+
+## Usage
+
+- Select an algorithm category from the home page
+- Choose a specific algorithm to visualize
+- Adjust parameters and settings as needed
+- Click the play button to start the visualization
+- Use the controls to pause, resume, or reset the visualization
+
+
+
